@@ -21,6 +21,8 @@ const runtimeFiles = [
   'app.js',
   'preload.js',
   'logo.png',
+  'screenshot.png',
+  'build-plugin.sh',
   'package.json',
   'package-lock.json',
   '.npmrc',

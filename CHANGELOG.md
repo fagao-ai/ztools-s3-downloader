@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 - 2026-12-03
+
+- 改用独立发布的 `@fagao-ai/opendal-s3` S3-only Node 包
+- 支持 macOS Apple Silicon/Intel、Windows x64、Linux x64
+- 同一个安装包包含四个平台二进制，约 9.5 MB
+
 ## 0.1.1 - 2026-12-01
 
 - 界面移除底层存储组件名称和运行环境信息
